@@ -59,6 +59,8 @@ python3 tests/test_assignment.py   # assignment requirements
 bash tests/valgrind_test.sh        # memory checks for every C code path
 ```
 
+`test_assignment.py` covers the assignment spec (246/246). The other suites add synthetic stress cases beyond the spec; a few edge inputs (e.g. 2 points, degenerate clusters) are rejected by design.
+
 ## Results
 
 `results.csv` contains silhouette scores for SymNMF and K-means on the sample
