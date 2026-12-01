@@ -1,0 +1,19 @@
+# Build artifacts
+/symnmf
+*.o
+*.so
+build/
+*.egg-info/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Temporary test files
+_*.txt
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
